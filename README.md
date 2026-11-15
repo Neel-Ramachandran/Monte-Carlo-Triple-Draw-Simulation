@@ -11,6 +11,8 @@ so you're trying to make the lowest five unpaired cards you can.
 
 ## Running it
 
+Requires Node.js 18 or newer (Vite 5's minimum supported version).
+
 ```
 npm install
 npm run dev
