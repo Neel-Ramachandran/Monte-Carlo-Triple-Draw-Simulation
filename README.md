@@ -2,8 +2,8 @@
 
 A Monte Carlo simulator for No-Limit 2-7 Triple Draw that I built to study
 pat-vs-break spots. You give it a starting five-card hand and it runs thousands
-of trials drawing against a random deck, then shows you what your hand actually
-turns into and whether standing pat or breaking is the better play.
+of trials drawing from a randomly shuffled deck, then shows you what your hand
+actually turns into and whether standing pat or breaking is the better play.
 
 If you don't play 2-7: it's a lowball game where the best possible hand is
 7-5-4-3-2. Aces are always high, and straights and flushes count against you,
