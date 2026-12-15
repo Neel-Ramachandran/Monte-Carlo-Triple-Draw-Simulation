@@ -50,7 +50,8 @@ lower is better and straights and flushes get pushed down the rankings.
 ## Known limitation
 
 The auto-draw heuristic keeps low unpaired cards but it doesn't actively avoid
-drawing into straights, so the numbers are a little rougher than a real solver.
+drawing into straights or flushes (it never looks at suits), so the numbers
+are a little rougher than a real solver.
 Fixing that means writing proper 2-7 draw logic, which is the next thing I'd
 add.
 
